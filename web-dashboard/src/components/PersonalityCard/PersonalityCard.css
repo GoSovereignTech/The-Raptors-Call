@@ -1,0 +1,843 @@
+.page-PersonalityCardView .palette {
+    background: #CAA2F2; 
+    background: #7D6BBF;
+    background: #171C73; 
+    background: #1B4C8C;
+    background: #F2F2F2; 
+}
+
+.PersonaltyCard select.form-select, 
+.PersonaltyCard input,
+.PersonaltyCard select {
+   background: #e7cffc !important;
+}
+
+
+
+.PersonaltyCard .card {
+    border: none; 
+    background: transparent;
+}
+.PersonaltyCard .card-header {
+    background: #7d6bbf;
+    color: #f4f0f8;
+    font-weight: 800;
+    font-variant: all-small-caps;
+    border: none;
+}
+.PersonaltyCard .personalityForm__label {
+    background: rgba(253, 227, 253, 0.454);
+    min-width: 222px;
+    padding: 0 0 0 8px;
+    width: auto;
+    margin: 0 auto 0 0; 
+    position: relative;
+    line-height:2.5;
+}
+
+.PersonaltyCard .anatomyBtn.btn {
+    position: relative;
+    width: 240px;
+    border-radius: 8px;
+    margin: auto;
+
+}
+
+.PersonaltyCard .anatomyQuestion {
+    background: darkslateblue;
+    padding: 0;
+    
+    border-radius: 4px;
+    margin: 12px auto;
+    height: 0px; 
+    width: 90%;
+    transition: height 200ms ease-in 0s; 
+    overflow: hidden;
+    display:block;
+    position:relative;
+    color: white;
+}
+
+.PersonaltyCard .anatomyQuestion.is-visible {
+    height: auto; 
+    min-height: 900px;
+    padding: 16px 32px;
+    margin: 16px auto;
+   
+}
+h4.anatomyQuestion__hdr1 {
+    padding-bottom: 8px;
+    border: 1px solid silver;
+    border-width: 0 0 1px 0;
+    margin: 10px 0 18px 0;
+}
+
+
+.PersonaltyCard .personalityForm__label.red {
+    text-shadow: 0px 0px 1px #ff0000d4;
+    text-rendering: geometricPrecision;
+}
+
+.PersonaltyCard.container,
+.PersonalityCard.container-lg {
+    background: #7D6BBF;
+    max-width: 1024px;
+}
+.PersonaltyCard .btn {
+    background: #ac9fb1;
+    border:none;
+    border-radius:50%;
+    box-shadow:none;
+    border-radius: 50%;
+}
+
+.page-CalendarAdder .LF-layout___top-block,
+.page-relationshipPersistence .LF-layout___top-block,
+.page-passAgg .LF-layout___top-block,
+.page-emotionalRegulation .LF-layout___top-block,
+.page-empathy .LF-layout___top-block,
+.page-pessOpt .LF-layout___top-block,
+.page-MillenniumFamily .LF-layout___top-block,
+.page-comm .LF-layout___top-block,
+.page-comingSoon .LF-layout___top-block,
+.page-ll .LF-layout___top-block,
+.page-conflict .LF-layout___top-block,
+.page-pessmOpt .LF-layout___top-block,
+.page-big5 .LF-layout___top-block,
+.page-GOGPersonality .LF-layout___top-block,
+.page-MillenniumFamily .LF-layout___top-block,
+.page-PersonalityTestPessimismOptimism .LF-layout___top-block,
+.page-ConflictHandlingDimensions .LF-layout___top-block, 
+.page-PersonalityTestBig5 .LF-layout___top-block,
+.page-ConflictHandlingDimensions  .LF-layout___top-block,
+.page-PersonalityCardView .LF-layout___top-block ,
+.page-PersonalityDashboard .LF-layout___top-block   {
+    background: #ac9fb1 !important;
+    background: #7D6BBF !important;
+    border: none;
+}
+.page-PersonalityTestPessimismOptimism .PersonalityTestContainer, 
+.page-ConflictHandlingDimensions .PersonalityTestContainer,
+.page-PersonalityTestBig5 .PersonalityTestContainer {
+    max-width: 400px;
+    margin: 0 auto;
+    color: white;
+    font-weight: bold;
+}
+ 
+
+.PersonaltyCard .PersonaltyCard__btn-defaults  {
+    margin-left: 8px;
+    position: relative;
+    background: #ac9fb1;
+    border-radius: 16px;
+    border: none;
+    box-shadow: none;
+}
+.PersonaltyCard .PersonalityCard__caption-btn.btn.bn-secondary, 
+.PersonaltyCard .PersonalityCard__caption-btn.btn  {
+    background: #ac9fb1;
+    background: transparent;
+    border: none;
+    border-radius: 50%;
+    box-shadow: none;
+    width: 36px;
+    height: 36px;
+    min-height: 36px;
+    max-height: 36px;
+    text-align: center;
+    padding: 2px;
+}
+.PersonaltyCard .text-red {
+    position: relative; 
+    vertical-align: middle;
+    font-weight:bold;
+    color:darkred;
+    opacity:0.3;
+    margin-right:8px;
+    display:inline-block;
+}
+.PersonaltyCard .d-flex.justify-content-center.card-body {
+    margin-top: 0;
+    padding-top: 0;
+}
+.PersonaltyCard .nav-tabs .nav-link {
+    color:black; 
+    font-weight: bold;
+    border-width: 2px;
+    border-color: #1c0e35;
+    background: #d1c4e9;
+    border: none;
+}
+.PersonaltyCard .nav-tabs .nav-item.show .nav-link, 
+.PersonaltyCard .nav-tabs .nav-link.active {
+    color: white;  
+    font-weight: bold;
+    border-width: 2px;
+    
+    background: #3b2c72
+}
+
+.PersonaltyCard  .tab-content {
+    border-bottom: 0;
+    color: white; 
+}
+
+
+.PersonaltyCard .PersonalityCard__generate-btn.generation-btns {
+    border-radius: 12px;
+    margin-right: 8px;
+    background: #1e4698;
+    color: #e7cffd;
+    box-shadow: 2px 2px 4px darkblue;
+    font-weight: bold;
+}
+
+.PersonaltyCard .small-label {
+    display:block;
+    color:grey;
+    opacity:0.7;
+}
+.PersonaltyCard .mb-3{ 
+    justify-items: center;
+}
+
+/* selected is btn primary y */
+.PersonaltyCard  .tab-pane .btn {
+    border-radius: 16px;
+}
+.PersonaltyCard  .tab-pane .btn.btn-primary{
+    background: #ffc107;
+    color: black;
+    font-weight: 500;
+    text-shadow: 1px 2px 2px white;
+}
+.PersonaltyCard .card-body {
+background: #7D6BBF;
+max-width: 770px;
+    margin: auto;
+}
+
+.PersonalityRow__mini-columns-2 {
+    max-width: 690px;
+    justify-content: center;
+    margin: auto;
+    min-width: 690px;
+}
+
+
+.PersonaltyCard .tab-content .tab-pane.active .card,
+.PersonaltyCard .tab-content .tab-pane.active .card-body,
+.PersonaltyCard .tab-content .tab-pane.active .card-header{
+    border-color: rebeccapurple;
+background: #3b2c72;
+color: white; 
+}
+
+.PersonaltyCard .profile__stat--slider,
+.PersonaltyCard .profile__stat--slider > div,
+.PersonaltyCard .profile__stat--slider > div form-range {
+    width: 100%;
+}
+
+.PersonaltyCard .TikTokEmbedComponent,
+.PersonaltyCard .TikTokEmbedComponent div,
+.PersonaltyCard .TikTokEmbedComponent p,
+.PersonaltyCard .TikTokEmbedComponent .card  {
+    background: whitesmoke; 
+    color: black;
+}
+
+.PersonaltyCard .container {
+    background: transparent !important;
+    max-width: 840px;
+}
+
+.PersonalityCard-container1.container > .row > .PersonalityCard-container1__col-lvl-1{
+    min-height: 700px;
+    min-width:360px;
+
+}
+  .PersonalityLink-to-test {
+    color: rgb(33, 37, 41);
+    font-size: 15px;
+     text-decoration:none;
+  }
+   .PersonalityLink-to-test:hover {
+    text-decoration:underline;
+   }
+
+.personality-insruction-caption.text-center.text-white {
+    font-weight: 400;
+    line-height: 1.4;
+    text-align: center;
+    font-size: 16px;
+    font-family: "Roboto", sans-serif;
+    font-variant: normal;
+    padding: 16px 0;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.PersonaltyCard  .personalityResult__select.form-select {
+    width: 255px;
+    min-width:255px;
+    padding: 8px;
+    resize: none;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    
+    overflow: hidden;
+}
+
+input.personalityResult__select.form-control {
+    width: 255px;
+    min-width: 255px;
+}
+
+.PersonaltyCard .personality-card__header {
+    font-size: 25.58px;
+    font-variant-alternates: normal;
+    font-variant-caps: all-small-caps;
+    font-variant-ligatures: normal;
+    font-variant-numeric: normal;
+    font-variant-position: normal;
+    font-weight: 500;
+    height: 30.6944px;
+    padding-bottom:0;
+    margin-bottom:0;
+    line-height:1;
+  }
+  .PersonaltyCard .personality-card__header.personality-card__header--block {
+        position: relative;
+    margin: 32px auto 4px auto;
+    left: 0;
+    right: 0;
+    text-align: center;
+    color: white;
+    margin-top: 24px;
+}
+
+.PersonaltyCard.is-showing-magical-glow .personalityForm__label, 
+.PersonaltyCard.is-showing-magical-glow  input,
+.PersonaltyCard.is-showing-magical-glow .personalityResult__select.form-select,
+.PersonaltyCard.is-showing-magical-glow .your-appearance select{
+    box-shadow: 1px 1px 9px 4px white !important; 
+    border: 1px solid white;
+}
+
+.PersonalityForm__tooltip { 
+    position: relative;
+    transform: none;
+    left: initial;
+    min-height: 40px;
+    height: auto;
+    min-width: 240px;
+    display: block;
+    top: 0;
+    right: initial;
+    z-index: 10000000000;
+    visibility: visible;
+    background: white;
+    opacity: 1;
+    padding: 4px 8px;
+}
+ 
+.PersonalityForm.info-icon {
+    position:relative;
+    display:inline-block;
+    min-width:40px;
+}
+
+.Personality-Section-Complete-Mark {
+    display: none;
+}
+
+.PersonaltyCard.is-showing-magical-glow .Personality-Section-Complete-Mark {
+    position: absolute;
+    left: initial;
+    right: 15%;
+    bottom: initial;
+    z-index: 100;
+    display: block;
+    border-radius: 100%;
+    background-color: #12471273;
+    color: lightgreen;
+    width: 60px;
+    height: 60px;
+    top: 0;
+    text-align: center;
+    line-height: 2;
+    font-size: 110%;
+    font-weight: bold;
+    text-shadow: 1px 1px 1px gold;
+    border: none;
+    margin: 0;
+}
+
+.PersonaltyCard .nav-item {
+    margin-bottom:0;
+    padding-bottom:0;
+}
+
+.personality-preset-container {
+    background: #0c00ff2b;
+    padding: 4px 8px;
+    border-radius: 16px;
+    border: none;
+  
+}
+
+.Personality_titleIcons {
+    height: 50px;
+    width:auto;
+    margin: 0 auto; 
+    display:block;
+    position:relative;
+    opacity: 0.8;
+}
+
+
+.PersonaltyCard .form-check-input:checked {
+  background-color: #007bff;
+  border-color: #007bff;
+}
+
+
+
+.PersonaltyCard .form-check-input {
+  margin-top: 0.2rem;
+}
+
+.PersonaltyCard .xtraLarge-font {
+    font-size: 4vw;
+    font-weight:bold;
+}
+@media( min-width:600px ) {
+
+    .PersonaltyCard .xtraLarge-font {
+        font-size: 28px; 
+    }
+}
+
+
+.Challenges {
+    background: transparent;
+    border-radius: 8px;
+    color: white;
+    border: 1px solid #f5f5f526;
+    padding: 16px 0;
+}
+.Challenges__header-block {
+    padding: 16px;
+}
+.Challenges .accordion-header,
+.Challenges .accordion-header .accordion-button.collapsed {
+    background:#ede7f6; 
+    color: #311B92;
+    font-weight: 700;
+}
+
+.Challenges .accordion-header  .accordion-button:not(.collapsed) {
+    background: #D1C4E9;
+    font-weight: 700;
+
+}
+
+
+/* TestNavigation.css */
+.test-nav {
+    width: 70px;
+    padding: 0;
+    height: 39px;
+    color: white;
+   
+    overflow: hidden;
+    background-color: rebeccapurple;
+    transition: all 0.3s ease;
+    top: 16px;
+    left: 16px;
+    bottom: 0;
+    z-index: 1000;
+}
+
+.test-nav.is-visible {
+     position: fixed;
+    padding: 16px 32px;
+    min-width: 270px;
+    height: 100vh;
+    width: 70vw;
+    scroll-behavior: smooth;
+    overflow-y: scroll;
+}
+
+.test-nav-header {
+  margin-bottom: 20px;
+}
+
+.test-nav--btn {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: white;
+  padding: 5px 10px;
+  cursor: pointer;
+  margin-bottom: 15px;
+  
+}
+
+.category-tests {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.test-link {
+  color: #e0e0e0;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  display: block;
+  transition: all 0.2s;
+}
+
+.test-link:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.test-link.active {
+  background: rgba(255, 255, 255, 0.15);
+  font-weight: bold;
+}
+
+.test-link.completed {
+  opacity: 0.7;
+}
+.test-info {
+   display: flex;
+   justify-content: space-between;
+   align-items: end;
+}
+.test-name {
+  flex-grow: 1;
+}
+
+.badge {
+  background: #5d3d8b;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 0.8em;
+}
+
+.badge.completed {
+  background: #4CAF50;
+}
+
+.test-meta {
+  font-size: 0.8em;
+  color: #aaa;
+  margin-top: 4px;
+}
+
+/* Accordion styling overrides */
+.accordion-button {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+  color: white !important;
+  padding: 12px 20px !important;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+.accordion-body {
+  padding: 15px 0 !important;
+}
+
+/* Add this to your CSS */
+.test-info.completed {
+  opacity: 0.7;
+  text-decoration: line-through;
+}
+
+.test-link {
+  /* existing styles */
+  display: block;
+  text-decoration: none;
+}
+
+.test-link:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.test-link.active {
+  background-color: rgba(255, 255, 255, 0.15);
+  font-weight: bold;
+}
+
+.test-container .accordion-header {
+    background: rebeccapurple;
+} 
+
+.test-container .accordion-body .test-link .test-name {
+    color: rebeccapurple;
+    font-weight: 500;
+}
+
+.test-container .accordion-body .test-link .test-name:focus-in,
+.test-container .accordion-body .test-link .test-name:hover,
+.test-container .accordion-body .test-link .test-name:active, 
+.test-container .accordion-body .test-link .test-name:focus { 
+    text-decoration: underline;
+}
+
+.test-container .accordion-header {  
+    border: 1px solid white;
+    border-radius: 8px;
+    border-width: 1px 1px 0 0;
+    background: rebeccapurple;
+}
+
+
+.test-container .accordion-body .test-link .badge {
+    background: #663399db;
+    width: 30px;
+    height: 30px;
+    border-radius: 100%;
+    line-height: 2;
+}
+
+.Personality-sticky-header {
+    position: sticky;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: block;
+    height: 120px; 
+    color: white;
+     overflow: visible;
+
+    background-repeat: no-repeat;
+    background-size: auto 94px;
+    background-position-x: 30%;
+    background-color: #7d6bbf;
+
+}
+.test-nav .dropdown-toggle.btn {
+    background: transparent;
+    border: none;
+}
+.test-container .accordion-header,
+.test-container .test-nav--btn,
+.test-container .btn-primary.btn-sm {
+    background: #7D6BBF;
+}
+.test-container .test-body {
+    min-height: 89vh; 
+    padding-top: 112px !important;
+}
+.test-content .questions-list .option-radio { 
+    text-align: center;
+}
+
+
+/* option radio */
+/* Hide the default radio button */
+.test-content .option-radio input[type="radio"] {
+  opacity: 0;
+  position: fixed;
+  width: 0;
+}
+
+/* The label will be our clickable area */
+.test-content .option-radio label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  padding: 5px;
+}
+
+/* Create a custom radio button appearance using a pseudo-element */
+.test-content .option-radio  label::before {
+  content: '';
+  width: 1.25em;
+  height: 1.25em;
+  border: 2px solid #8a2be2; /* Purple border */
+  border-radius: 50%; /* Make it a circle */
+  margin-right: 0.5em;
+  background-color: white; /* Default background */
+  transition: all 0.2s ease-in-out; /* Smooth transition */
+}
+
+/* Style the custom radio button WHEN the actual (hidden) radio is checked */
+.test-content .option-radio  input[type="radio"]:checked + label::before {
+  background-color: #8a2be2; /* Purple fill when checked */
+  border-color: #8a2be2;
+  box-shadow: inset 0 0 0 4px white; /* Creates the inner circle effect */
+}
+
+/* Optional: Add a focus style for accessibility */
+.test-content .option-radio  input[type="radio"]:focus + label::before {
+  box-shadow: 0 0 0 3px #e0d8f0; /* A light lavender glow on focus */
+}
+
+
+
+
+.test-content .questions-list .card {
+    background: none;
+}
+.test-content .questions-list .card-body { 
+    background: #D1C4E9;
+    box-shadow: 3px 4px 6px #0000003b;
+    border-radius: 8px;
+        background: #7D6BBF;
+    color: white;
+        background: #a28acc;
+}
+.test-content .instructions__wrap {
+    background: #a28acc;
+    padding: 16px 16px 1px 16px;
+    border-radius: 8px 8px 0 0;
+    margin-bottom: 0;
+
+}
+.test-content .questions-list .card-body input[type="radio"] {
+    border-radius: 100%;
+    height: 25px;
+    width: 25px;
+    display: inline-block;
+    vertical-align: bottom;
+    overflow: visible;
+}
+.test-content .questions-list .card-body label.option-radio {
+    font-size: 14px;
+}
+
+
+ 
+.test-container .progress {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+      background: transparent;
+      position: fixed;
+    z-index: 100;
+  height: 8px;
+  border: none;
+  border-radius: 32px 32px 0 32px;
+  overflow: hidden; /* Ensures the fill stays within the rounded corners */
+}
+/* Style the track (the background) of the progress bar */
+.test-container .progress::-webkit-progress-bar {
+  background-color: #e0d8f0; /* A light lavender for the track */
+}
+/* Style the fill (the progress value) of the progress bar */
+.test-container .progress::-webkit-progress-value {
+  background-color: #8a2be2; /* Your primary purple color */
+  border-radius: 10px;
+}
+
+/* Add Firefox-specific styling */
+.test-container .progress::-moz-progress-bar {
+  background-color: #8a2be2;
+  border-radius: 10px;
+}
+
+.test-container .results-card {
+    width: 80%;
+    margin: 48px auto 0 auto;
+}
+
+.PersonalityDashboard__card {
+  background: rgb(125, 107, 191);
+}
+
+.fluid-image {
+    width: 100%;
+}
+  
+.Personality_Dashboard__icon { 
+        width: 60px; 
+        height: 60px;
+        position: relative;
+        display:inline-block; 
+        margin:4px; 
+                
+} 
+.Personality_Dashboard__icon .img { 
+    width: 60px;
+    height: auto;
+    display: block;
+    margin:0;
+    filter:grayscale(0.8);
+    transition: all 200ms ease-in 0s;
+
+}
+.Personality_Dashboard__icon .img:focus-in,
+.Personality_Dashboard__icon .img:active, 
+.Personality_Dashboard__icon .img:focus,
+.Personality_Dashboard__icon .img:hover { 
+    filter:grayscale(0);
+}/* Base icon styles */
+
+.calendar-options-Wrap {
+    position:relative; 
+    width: 90%;
+    max-width: 490px;
+    margin:8px auto;
+    display:block;
+background: linear-gradient(rgb(154 134 200), #8579c0, rgb(102, 53, 120))
+}
+.calendar-options-Wrap-hdr {
+    color: white;
+    width:100%;
+    padding:16px 32px;
+    text-align:center;
+    font-weight:800;
+}
+.calendar-options-Wrap-img-wrap {
+    width: 100%
+}
+.calendar-options-Wrap-img {
+    width: 100%; 
+    position:relative;
+    display:block;
+    margin:16px auto;
+}
+.calendar-icon {
+  display: inline-block;
+  width: 50px;
+  height: 50px;
+  background-image: url(./../../assets/email-icons.png);
+  background-repeat: no-repeat;
+  margin: 0 8px 0 0;
+}
+
+/* Container for responsive adjustments */
+.calendar-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.calendar-options button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.85rem;
+  min-width: 80px;
+background: linear-gradient(-130deg, #a093d0, #8679c0);
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px;
+    border-style: groove;
+    border-color: #9182c6;
+}
+
+

@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--  
+    http://localhost:5173/MRFS-LandingPg.html
+
+-->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Millennium Relationship &amp; Family System | GOGPersonality</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald&family=Montserrat:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400;1,700&family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-deep: #140e24;
+      --bg-card: #1f1636;
+      --bg-card-alt: #281c45;
+      --purple-primary: #7c52c9;
+      --purple-light: #b695f8;
+      --purple-glow: rgba(164, 124, 240, 0.35);
+      --pink-accent: #f3a6d8;
+      --gold-accent: #f5d076;
+      --text-white: #ffffff;
+      --text-muted: #d8cef0;
+      --border-soft: rgba(182, 149, 248, 0.25);
+      --danger-red: #ff6b81;
+      --success-green: #5ce196;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: linear-gradient(180deg, #1b1233 0%, #2b1b4e 35%, #19102e 70%, #120b22 100%);
+      color: var(--text-white);
+      line-height: 1.65;
+      overflow-x: hidden;
+
+        /* background-image: url(data:image/svg+xml;charset=utf8,%3Csvg%20viewBox%3D%220%200%20512%20512%22%20width%3D%22512%22%20height%3D%22512%22%20version%3D%221.1%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%20%3Cfilter%20id%3D%22noise%22%3E%20%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%220.875%22%20result%3D%22noise%22%20%2F%3E%20%3CfeColorMatrix%20type%3D%22matrix%22%20values%3D%220.15625%200%200%200%200%200%200.03515625%200%200%200%200%200%200.5%200%200%200%200%200%200.38671875%200%22%20%2F%3E%20%3C%2Ffilter%3E%20%3Crect%20filter%3D%22url%28%23noise%29%22%20x%3D%220%22%20y%3D%220%22%20width%3D%22512%22%20height%3D%22512%22%20fill%3D%22transparent%22%20opacity%3D%221%22%20%2F%3E%3C%2Fsvg%3E), radial-gradient(50% 50% at 50% 50%, rgba(125, 107, 191, 0.969) 0%, rgba(125, 107, 191, 0.8) 100%), url(explainerImages/sm-page-anime-book-.png); */
+        background-size: 512px, cover, cover;
+        background-position: center, 0% 0%, center;
+        background-repeat: repeat, repeat, repeat-y;
+        background-color: #EDE8E8;
+         background-image:url(data:image/svg+xml;charset=utf8,%3Csvg%20viewBox%3D%220%200%20512%20512%22%20width%3D%22512%22%20height%3D%22512%22%20version%3D%221.1%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%20%3Cfilter%20id%3D%22noise%22%3E%20%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%220.875%22%20result%3D%22noise%22%20%2F%3E%20%3CfeColorMatrix%20type%3D%22matrix%22%20values%3D%220.15625%200%200%200%200%200%200.03515625%200%200%200%200%200%200.5%200%200%200%200%200%200.38671875%200%22%20%2F%3E%20%3C%2Ffilter%3E%20%3Crect%20filter%3D%22url%28%23noise%29%22%20x%3D%220%22%20y%3D%220%22%20width%3D%22512%22%20height%3D%22512%22%20fill%3D%22transparent%22%20opacity%3D%221%22%20%2F%3E%3C%2Fsvg%3E), radial-gradient(50% 50% at 50% 50%, rgba(125, 107, 191, 0.969) 0%, rgba(125, 107, 191, 0.8) 100%);
+    }
+  
+
+
+    a {
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Top Navigation / Quick Library Bar */
+    .top-bar {
+      background: rgba(18, 11, 34, 0.9);
+      border-bottom: 1px solid var(--border-soft);
+      padding: 14px 24px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(10px);
+      background: #655BA6;
+    }
+
+    .top-bar-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand-tag {
+font-size: 0.78rem;
+    font-weight: 400;
+    letter-spacing: 0.18em; 
+     color: #ffffff;
+    text-shadow: 1px 1px #826ebb;
+    
+  font-family: 'Oswald', sans-serif; 
+  font-size: 0.78rem;
+  font-weight: 400; /* League Gothic only has weight 400 */
+ 
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #ffffff;
+  text-shadow: 1px 1px #826ebb;
+  text-shadow: unset; 
+    }
+
+    .top-nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .top-nav-links a {
+      font-size: 0.78rem;
+      font-weight: 400;
+      
+      color: var(--text-white);
+      background: rgba(124, 82, 201, 0.28);
+      border: 1px solid var(--border-soft);
+      padding: 8px 16px;
+letter-spacing: 0.15em;
+      border-radius: 999px;
+      transition: all 0.2s ease;
+        border: 1px solid white;
+        background: #00000005;
+        font-family: 'Montserrat', sans-serif;
+        letter-spacing: 0;
+    }
+
+    .top-nav-links a:hover {
+      background: var(--purple-primary);
+      border-color: var(--purple-light);
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 56px 24px 48px;
+      background: radial-gradient(circle at top center, rgba(168, 123, 245, 0.28) 0%, rgba(27, 18, 51, 0) 68%);
+    }
+
+
+    .eyebrow {
+      font-size: 0.85rem;
+      font-weight: 800;
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+      color: var(--purple-light);
+      margin-bottom: 24px;
+
+     
+    text-transform: uppercase;
+    color: #FFFFFF;
+    font-family: 'Oswald', sans-serif;
+    letter-spacing: 0.35rem;
+    width: calc(100% + 0.35rem);
+    font-size: 1em;
+    line-height: 1.75;
+    font-weight: 400;
+    text-shadow: 0.088rem 0.088rem 0.125rem rgba(0, 0, 0, 0.271);
+
+    }
+
+    /* Large Book Cover Visual Card */
+    .hero-cover-wrapper {
+      max-width: 540px;
+      margin: 0 auto 36px;
+      border-radius: 0 18px 18px 0;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65), 0 0 40px var(--purple-glow);
+      border: 2px solid rgba(255, 255, 255, 0.22);
+      position: relative;
+      background: linear-gradient(165deg, #4b397a 0%, #8367b8 28%, #d7a6db 55%, #f4bfd9 72%, #68509c 100%);
+       box-shadow: -0rem -0rem 6.125rem 0.125rem rgba(255, 255, 255, 0.929);
+    transition: none;
+    border-width: 0 10px 0 0 ;
+    
+    }
+
+    /* Replace src with your hosted COVER-Purple Sky Book Cover (15).png path */
+    .hero-cover-img {
+      width: 100%;
+      display: block;
+      object-fit: cover;
+    }
+
+    .hero-cover-fallback {
+      padding: 56px 32px;
+      text-align: center;
+      color: #fff;
+      text-shadow: 0 3px 16px rgba(34, 18, 66, 0.65);
+    }
+
+    .cover-script-top {
+      font-family: 'Great Vibes', cursive;
+      font-size: 2.6rem;
+      line-height: 1;
+      margin-bottom: -6px;
+    }
+
+    .cover-main-title {
+      font-size: 2.3rem;
+      font-weight: 900;
+      font-style: italic;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: #ede4ff;
+      margin-bottom: 6px;
+    }
+
+    .cover-subtitle {
+      font-size: 0.92rem;
+      font-weight: 700;
+      font-style: italic;
+      margin-bottom: 34px;
+    }
+
+    .cover-novel-title {
+      font-family: 'Great Vibes', cursive;
+      font-size: 4.1rem;
+      line-height: 1.05;
+      margin-bottom: 140px;
+    }
+
+    .cover-author-label {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .cover-author-name {
+      font-size: 2.1rem;
+      font-weight: 900;
+      font-style: italic;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+
+    /* Primary CTA Button Grid */
+    .cta-cluster {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+      margin: 28px auto 16px;
+      max-width: 880px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 16px 28px;
+      border-radius: 12px;
+      font-weight: 800;
+      font-size: 0.95rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+      cursor: pointer;
+      text-align: center;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-free {
+      background: linear-gradient(135deg, #f5d076 0%, #e6a93c 100%);
+      color: #1b1233;
+      box-shadow: 0 10px 28px rgba(245, 208, 118, 0.35);
+    }
+
+    .btn-novel {
+      background: linear-gradient(135deg, #9867f0 0%, #683bb8 100%);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      box-shadow: 0 10px 28px rgba(124, 82, 201, 0.45);
+    }
+
+    .btn-app {
+      background: linear-gradient(135deg, #e07bc0 0%, #9b4dca 100%);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      box-shadow: 0 10px 28px rgba(224, 123, 192, 0.35);
+    }
+
+    .btn-library {
+      background: rgba(255, 255, 255, 0.1);
+      color: var(--purple-light);
+      border: 1px solid var(--purple-light);
+    }
+
+    .btn-library:hover {
+      background: rgba(182, 149, 248, 0.22);
+      color: #fff;
+    }
+
+    .coupon-banner {
+      max-width: 740px;
+      margin: 20px auto 0;
+      background: rgba(245, 208, 118, 0.12);
+      border: 1px dashed var(--gold-accent);
+      border-radius: 12px;
+      padding: 14px 20px;
+      font-size: 0.92rem;
+      color: #fff5d6;
+          text-align: left;
+    }
+
+    .coupon-banner strong {
+      color: var(--gold-accent);
+    }
+
+    /* Section Styling */
+    section {
+      padding: 52px 0;
+      border-top: 1px solid var(--border-soft);
+    }
+
+    .section-card {
+      /* background: var(--bg-card); */
+      border: 1px solid var(--border-soft);
+      border-radius: 20px;
+      padding: 40px 36px;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.4);
+    }
+
+    h2.section-heading {
+      font-size: 2rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      line-height: 1.25;
+      margin-bottom: 20px;
+      text-align: center;
+      color: #F2D5DB;
+      color:#F2BDE4; 
+    }
+
+    .danger-heading {
+      color: var(--danger-red);
+      text-shadow: 0 0 24px rgba(255, 107, 129, 0.3);
+    }
+
+    .purple-heading {
+      color: var(--purple-light);
+    }
+
+    /* Pain Points List */
+    .pain-lead {
+      font-size: 1.25rem;
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 22px;
+      color: var(--pink-accent);
+      color: #F2BDE4;
+    }
+
+    .pain-list {
+      list-style: none;
+      max-width: 620px;
+      margin: 0 auto 28px;
+      display: grid;
+      gap: 12px;
+     
+    }
+
+    .pain-list li {
+      background: rgba(255, 107, 129, 0.1);
+      border-left: 4px solid var(--danger-red);
+      padding: 14px 20px;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      font-weight: 700;
+      border-color:#F2BDE4;
+      background: #655BA6;
+      
+    }
+
+    .pain-closer {
+      text-align: center;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .pain-closer span {
+      display: block;
+      margin-top: 8px;
+      color: var(--gold-accent);
+      font-size: 1.35rem;
+    }
+
+    /* Solution Section */
+    .solution-badge {
+      display: inline-block;
+      background: var(--purple-primary);
+      color: #fff;
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .solution-intro {
+      text-align: center;
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin-bottom: 24px;
+      color: var(--text-muted);
+    }
+
+    .vetting-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .vet-item {
+      background: var(--bg-card-alt);
+      border: 1px solid var(--border-soft);
+      padding: 16px 18px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .vet-dot {
+      color: var(--pink-accent);
+      font-size: 1.3rem;
+    }
+
+    .solution-tagline {
+      text-align: center;
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #fff;
+      background: rgba(124, 82, 201, 0.22);
+      padding: 18px;
+      border-radius: 12px;
+      border: 1px solid var(--purple-light);
+    }
+
+    /* Highlights & Stats */
+    .highlights-list {
+      list-style: none;
+      display: grid;
+      gap: 14px;
+      margin-bottom: 36px;
+    }
+
+    .highlights-list li {
+      background: rgba(255, 255, 255, 0.04);
+      padding: 16px 20px;
+      border-radius: 12px;
+      font-size: 1.05rem;
+      font-weight: 600;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .check-icon {
+      color: var(--success-green);
+      font-size: 1.25rem;
+      line-height: 1.3;
+      font-size: 2rem;
+    line-height: 1.3;
+    vertical-align: baseline;
+    display: inline-block;
+    position: relative;
+    margin: -4px 0;
+    color: white;
+    padding: 0;
+    top: -7px;
+}
+  
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+
+    .stat-box {
+      background: linear-gradient(145deg, #2d1f52 0%, #1d1336 100%);
+      border: 1px solid var(--purple-light);
+      border-radius: 14px;
+      padding: 20px;
+      text-align: center;
+      font-weight: 800;
+      font-size: 1rem;
+      color: var(--gold-accent);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
+
+    /* Large Visual Showcase Grid (From Landing Page & Flyer) */
+    .visual-showcase {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      margin: 32px 0;
+    }
+
+    .showcase-card {
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border-soft);
+      background: var(--bg-card-alt);
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.45);
+    }
+
+    .showcase-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .showcase-caption {
+      padding: 16px;
+      text-align: center;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--purple-light);
+    }
+
+    /* 7-Phase Novel Section */
+    .phases-list {
+      list-style: none;
+      counter-reset: phase-counter;
+      display: grid;
+      gap: 12px;
+      max-width: 720px;
+      margin: 24px auto 32px;
+    }
+
+    .phases-list li {
+      counter-increment: phase-counter;
+      background: var(--bg-card-alt);
+      border: 1px solid var(--border-soft);
+      padding: 15px 20px;
+      border-radius: 12px;
+      font-size: 1.05rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .phases-list li::before {
+      content: counter(phase-counter);
+      background: var(--purple-primary);
+      color: #fff;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      flex-shrink: 0;
+    }
+
+    /* Author Section */
+    .author-list {
+      list-style: none;
+      max-width: 680px;
+      margin: 0 auto 28px;
+      display: grid;
+      gap: 12px;
+    }
+
+    .author-list li {
+      padding: 12px 18px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 10px;
+      font-size: 1.05rem;
+      font-weight: 600;
+    }
+
+    .author-list li::before {
+      content: "• ";
+      color: var(--pink-accent);
+      font-weight: 900;
+    }
+
+    .quote-box {
+      max-width: 680px;
+      margin: 0 auto 28px;
+      padding: 28px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, rgba(124, 82, 201, 0.28) 0%, rgba(243, 166, 216, 0.16) 100%);
+      border: 1px solid var(--pink-accent);
+      text-align: center;
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 1.25rem;
+      line-height: 1.7;
+    }
+
+    .quote-author {
+      display: block;
+      margin-top: 12px;
+      font-family: 'Montserrat', sans-serif;
+      font-style: normal;
+      font-size: 0.95rem;
+      font-weight: 800;
+      color: var(--gold-accent);
+    }
+
+    .tragedy-callout {
+      text-align: center;
+      background: rgba(245, 208, 118, 0.12);
+      border: 1px solid var(--gold-accent);
+      border-radius: 14px;
+      padding: 22px;
+      font-size: 1.25rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--gold-accent);
+    }
+
+    /* Step 1 & Sneak Peek Section */
+    .step-box {
+      background: var(--bg-card-alt);
+      border: 1px solid var(--border-soft);
+      border-radius: 16px;
+      padding: 30px;
+      margin-bottom: 28px;
+      text-align: center;
+    }
+
+    .step-title {
+      font-size: 1.5rem;
+      font-weight: 900;
+      color: var(--pink-accent);
+      margin-bottom: 12px;
+    }
+
+    .sneak-peek-divider {
+      text-align: center;
+      padding: 36px 24px;
+      margin-top: 24px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #3c2470 0%, #6439a8 100%);
+      border: 2px solid var(--purple-light);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+    }
+
+    .sneak-peek-divider h2 {
+      font-size: 2.1rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 14px;
+    }
+
+    @media (max-width: 640px) {
+      .cover-novel-title {
+        font-size: 3rem;
+        margin-bottom: 90px;
+      }
+      .section-card {
+        padding: 28px 20px;
+      }
+      h2.section-heading {
+        font-size: 1.55rem;
+      }
+    }
+
+
+
+ 
+.cta-cluster  svg
+ {
+    fill: #FFEDAD;
+}
+
+.cta-cluster a {
+    display: inline-flex;
+    width: auto;
+    height: 4.5rem;
+    line-height: 4.5rem;
+    padding: 0 2.25rem;
+    vertical-align: middle;
+    text-transform: uppercase;
+    font-family: 'Oswald', sans-serif;
+    letter-spacing: 0.35rem;
+    padding-left: calc(0.35rem + 2.25rem);
+    font-size: 0.875em;
+    font-weight: 400;
+    border-radius: 2.5rem;
+    background-color: transparent;
+    color: white;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    transition: transform 0.375s ease, color 0.375s ease, background-color 0.375s ease, border-color 0.375s ease;
+    border: 2px solid white;
+}
+.buttons.style1 li a svg {
+        display: block;
+        fill: #FFEDAD;
+        flex-grow: 0;
+        flex-shrink: 0;
+        height: 100%;
+        min-width: 18px;
+        pointer-events: none;
+        width: 2.03125em;
+        margin-left: 1.5rem;
+        margin-right: calc(-0.125em + 0.35rem);
+        transition: fill 0.375s ease;
+
+    }
+
+.pain-list li,
+.pain-list a,
+.cta-cluster a,
+.top-nav-links a {
+    font-family: 'Montserrat', sans-serif;
+    letter-spacing: 0;
+    font-weight: 400;
+}
+
+
+
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Navigation Bar with Direct Resource Links -->
+  <header class="top-bar">
+    <div class="top-bar-inner">
+      <div class="brand-tag">The Millennium Relationship &amp; Family System</div>
+      <nav class="top-nav-links">
+        <a href="https://sparklesnovel.gumroad.com/l/Prevent100Tragedies?layout=profile" target="_blank" rel="noopener">Let's Prevent 100+ Tragedies - Free Ebook Guide</a>
+        <a href="https://sparklesnovel.gumroad.com/l/MillenniumFamily?layout=profile" target="_blank" rel="noopener">The Novel</a>
+        <a href="https://theRaptors.netlify.app/personality" target="_blank" rel="noopener">Personality Test &amp; App</a>
+        <a href="https://sparklesnovel.gumroad.com/?section=_r7AKqNerJCkPD_OSiFDKQ%3D%3D" target="_blank" rel="noopener">Full Ebook Library</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" style="border-top: none;">
+    <div class="container">
+      <p class="eyebrow">THE MILLENNIUM RELATIONSHIP &amp; FAMILY SYSTEM</p>
+
+      <!-- Large Book Cover Visual (Matches PDF Page 1 & Uploaded Cover) -->
+      <div class="hero-cover-wrapper">
+        <img
+          src="explainerImages/visuals/SMALLER-MD-COVER-Purple Sky Book Cover (15) 2.png"
+          alt="Introducing The Millennium Family: You Can Make The Stars Align by Stephen Sutherland MD"
+          class="hero-cover-img"
+          onerror="this.style.display='none'; document.getElementById('cover-fallback').style.display='block';"
+        />
+        <div id="cover-fallback" class="hero-cover-fallback" style="display: none;">
+          <div class="cover-script-top">Introducing</div>
+          <div class="cover-main-title">THE MILLENNIUM FAMILY</div>
+          <div class="cover-subtitle">A Better Way to Do Love, Relationships &amp; Family</div>
+          <div class="cover-novel-title">You Can Make<br />The Stars Align</div>
+          <div class="cover-author-label">A Ground-Breaking Novel by</div>
+          <div class="cover-author-name">STEPHEN SUTHERLAND MD</div>
+        </div>
+      </div>
+
+      <!-- Primary Conversion Links -->
+      <div class="coupon-banner">
+        <strong>(1) START HERE WITH OUR FREE EBOOK:</strong> 
+        <br/>
+        Created by Dr. Sutherland, The Millennium Relationship & Family System Prevents 100+ relationship and family tragedies.
+         <br/>
+        <br/>Our FREE EBOOK lists the 100+ tragedies that this system  prevents.  
+        The System helps you Choose the Right One the first time.
+        <br/>
+       
+
+        <br/>  Inside OUR FREE EBOOK, are coupon codes (including <strong>50% OFF</strong> the full novel) to see it in action.  
+      </div>
+      <div class="cta-cluster">
+        <a href="https://sparklesnovel.gumroad.com/l/Prevent100Tragedies?layout=profile" target="_blank" rel="noopener" class="btn">
+           
+           1. Get the Free Guide: Prevent 100+ Tragedies 
+           
+        </a>
+        <a href="https://sparklesnovel.gumroad.com/l/MillenniumFamily?layout=profile" target="_blank" rel="noopener" class="btn">
+           Get the Novel (READ/LISTEN  to How It Works)
+            
+        </a>
+        <a href="https://theRaptors.netlify.app/personality" target="_blank" rel="noopener" class="btn">
+          Take the Personality Test To Start  &amp; Enter App
+        </a>
+        <a href="https://sparklesnovel.gumroad.com/?section=_r7AKqNerJCkPD_OSiFDKQ%3D%3D" target="_blank" rel="noopener" class="btn">
+          Browse Full Family Sovereignty Library
+        </a>
+      </div>
+
+
+    </div>
+  </section>
+
+  <!-- PAIN POINTS SECTION -->
+  <section>
+    <div class="container">
+      <div class="section-card">
+        <h2 class="section-heading danger-heading">STOP PLAYING RUSSIAN ROULETTE WITH YOUR LIFE.</h2>
+        <p class="pain-lead">Is Your Love Interest Going To Be ...</p>
+        <ul class="pain-list">
+          <li>a violent abuser?</li>
+          <li>a trafficker? - with plans to traffic you or your child? </li>
+          <li>obsessive - with strange affections?</li>
+          <li>HIV+ and hiding it?</li>
+          <li>trans and not telling you?</li>
+          <li>having a mood or personality disorder that affects family? 
+            <br/><small>( 10% to 20% of adults have a mood/personality disorder. 
+            But, the majority are not violent or dangerous.)</small>
+          </li>
+          <li>and fundamentally incompatible </li>
+         
+        </ul>
+        <div class="pain-closer">
+       The Prevelance of partners with these 
+       issues is more than 10% of the US Population. <br/> 
+        
+
+      These are common causes of relationship & family tragedies.
+      <br/>
+      <br/>
+
+           But we can "vet", "find out in advance" and figure out the wisest actions, matches and preparations.
+           <br/><br/>
+
+           
+           <small>Eg., You can opt-in or opt-out of various conditions and prevent 100 tragedies before they start.
+  
+             </small>
+        
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE SOLUTION SECTION 
+  <section>
+    <div class="container">
+      <div class="section-card" style="text-align: center;">
+        <span class="solution-badge">THE SOLUTION</span>
+        <h2 class="section-heading purple-heading">THE MILLENNIUM RELATIONSHIP &amp; FAMILY SYSTEM</h2>
+        <p class="solution-intro">The Millennium Relationships &amp; Family System Vets your partner(s) for:</p>
+
+        <div class="vetting-grid" style="text-align: left;">
+          <div class="vet-item"><span class="vet-dot">•</span> Psychology (mood, personality &amp; DV)</div>
+          <div class="vet-item"><span class="vet-dot">•</span> Financial Motives (your assets?)</div>
+          <div class="vet-item"><span class="vet-dot">•</span> Core Values</div>
+          <div class="vet-item"><span class="vet-dot">•</span> Health Status (HIV &amp; STD)</div>
+          <div class="vet-item"><span class="vet-dot">•</span> Gender History (trans status if any)</div>
+
+        </div>
+
+        <div class="solution-tagline">
+          This System Vets your partner(s) BEFORE YOU MEET, then it matches you — to meet, serendipitously.
+        </div>
+
+        <div class="cta-cluster" style="margin-top: 28px;">
+          <a href="https://sparklesnovel.gumroad.com/l/Prevent100Tragedies?layout=profile" target="_blank" rel="noopener" class="btn">
+            Download Free 100+ Tragedies Guide
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+   -->
+
+
+  <!-- HIGHLIGHTS & METRICS SECTION -->
+  <section>
+    <div class="container">
+      <div class="section-card">
+     
+        <h2 class="section-heading purple-heading"> 
+            
+     
+        <span style="font-size: 1.15rem; color: #fff;">THE MILLENNIUM RELATIONSHIP AND FAMILY SYSTEM</span></h2>
+
+        <ul class="highlights-list">
+          <li><span class="check-icon">☑</span>Phase: 1 Before Meeting<br/> 
+             Avoids common or fatal incompatibility via scientific matching</li>
+          <li><span class="check-icon">☑</span>Phase: 2 Character Development Before Meeting/Dating<br/> Neutralizes toxic traits using personality challenges</li>
+          <li><span class="check-icon">☑</span>Phase: 3 While Meeting/Dating<br/>  Prevents "dating murders" using undercover chaperones (waiters, drivers etc.)</li>
+
+          <li><span class="check-icon">☑</span>Phase: 4 Learn new skills and safety for family living. Eg.,
+           <br/>  •  Makes CPS/Foster care obsolete with our 8 to 10-parent protective homes. 
+           This means more protection & support for
+            both children and adults.</li>
+          <li><span class="check-icon">☑</span>
+            Phase: 5 Live Safely & Happily Ever After  
+         <br/> • slashes housing costs $600/month through shared mansion living
+         <br/> •  Protects your assets in relationship &amp; family life.
+        </li> 
+        </ul>
+
+        <div class="stats-grid">
+          <div class="stat-box">◆ 99% LESS DATING VIOLENCE</div>
+          <div class="stat-box">◆ 92% FEWER CPS INVOLVEMENT</div>
+          <div class="stat-box">◆ 89% RELAPSE PREVENTION FROM ITS GREATER SUPPORT SYSTEM</div>
+          <div class="stat-box">◆ $600/month Housing Savings FROM ITS HOUSING STRATEGY</div>
+          <div class="stat-box">◆ 100+ Relationship Tragedies Prevented!  </div>
+           <div class="stat-box">◆ 100 Benefits Gained. Get the Ebook & Novel to see them all </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- READ / LISTEN TO THE NOVEL SECTION -->
+  <section>
+    <div class="container">
+      <div class="section-card">
+        <h2 class="section-heading purple-heading">OUR SOLUTION IN ACTION</h2>
+        <h2 class="section-heading purple-heading">READ / LISTEN TO THE NOVEL</h2>
+
+        <!-- Large Visual Cards matching Page 3 of the PDF & Flyer -->
+        <div class="visual-showcase">
+          <div class="showcase-card">
+            <img src="explainerImages/COVER-Purple Sky Book Cover (15).png" alt="You Can Make The Stars Align Novel Cover" />
+            <div class="showcase-caption">The Blueprint Novel: You Can Make The Stars Align</div>
+          </div>
+          <div class="showcase-card">
+            <img src="explainerImages/Millennium Family.png" alt="Phase 1: Discover Your Personality Traits. Phase 2: Get Your Personality Card." />
+            <div class="showcase-caption">Phase 1 &amp; 2: Personality Traits, Cards &amp; Collective Family</div>
+          </div>
+        </div>
+
+        
+
+        <div class="cta-cluster">
+          <a href="https://sparklesnovel.gumroad.com/l/MillenniumFamily?layout=profile" target="_blank" rel="noopener" class="btn btn-novel">
+            GET THE NOVEL (PDF / AUDIO)
+          </a>
+          <a href="https://theRaptors.netlify.app/personality" target="_blank" rel="noopener" class="btn btn-app">
+            GET THE WEB APP
+          </a>
+        </div>
+
+        <p style="text-align: center; font-size: 1.15rem; font-weight: 700; margin-top: 28px; color: var(--pink-accent);">
+          The Novel Demonstrates how it works. Follow 6 strangers through our 7 phase system:
+        </p>
+
+        <ol class="phases-list">
+          <li>Vetting</li>
+          <li>New Personality Awareness</li>
+          <li>Our Personality Challenges that upgrade personality &amp; address toxic traits</li>
+          <li>First Meetups — Chaperoned meetings in safe spaces — Serendipity</li>
+          <li>Mansion Style Living — more supportive &amp; lavish</li>
+          <li>New Traditions — that make relationships &amp; families thrive</li>
+          <li>Happily Ever After</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE AUTHOR SECTION -->
+  <section>
+    <div class="container">
+      <div class="section-card">
+        <h2 class="section-heading purple-heading">THE AUTHOR</h2>
+        <p style="text-align: center; font-size: 1.2rem; font-weight: 800; margin-bottom: 18px;">Dr. Sutherland is:</p>
+
+        <ul class="author-list">
+          <li>A graduate of Howard Univ. c/o 2014</li>
+          <li>Trained in psychiatric screening for personality disorders</li>
+          <li>He wrote the Novel that shows how it can work IRL</li>
+          <li>Survived his own near-disastrous relationships which inspired this program — to make a better way for everyone</li>
+        </ul>
+
+        <div class="quote-box">
+          “People are like a box of chocolate.<br />
+          You don't know what's inside.<br />
+          But we peek inside and choose your favorite flavor.<br />
+          We make them sweeter,<br />
+          Then we deliver them to you.”
+          <span class="quote-author">— Dr. Stephen Sutherland, MD</span>
+        </div>
+
+        <div class="tragedy-callout">
+          THE ONLY SYSTEM DESIGNED TO PREVENT 100+ TRAGEDIES BEFORE THEY START &amp; YES! IT WILL WORK FOR YOU!
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEP 1 & SNEAK PEEK: THE APP AFTER THE BOOK -->
+  <section style="padding-bottom: 72px;">
+    <div class="container">
+      <div class="section-card">
+        <div class="step-box">
+            <div class="step-title">❤ Step 1: Get The Free Ebook with the 100+ list.</div>
+            <div class="step-title">❤ Step 2: Get the Novel (A Blueprint)</div>
+          <p style="font-size: 1.08rem; max-width: 680px; margin: 0 auto 24px; color: var(--text-muted);">
+            <strong>"You Can Make The Stars Align"</strong> shows how it works in real-life. Follow the characters as they flow from Phase 1 to Phase 7 and experience the easiest, safest, and most reliable relationships &amp; family of all time.
+            <br/> Use the 50% off Coupon Code that is in the Free Ebbok. 
+          </p>
+
+          <div class="cta-cluster" style="margin-bottom: 0;">
+            <a href="https://sparklesnovel.gumroad.com/l/Prevent100Tragedies?layout=profile" target="_blank" rel="noopener" class="btn btn-free">
+              FREE GUIDE: 100+ TRAGEDIES PREVENTED
+            </a>
+            <a href="https://sparklesnovel.gumroad.com/l/MillenniumFamily?layout=profile" target="_blank" rel="noopener" class="btn btn-novel">
+              GET THE NOVEL
+            </a>
+            <a href="https://sparklesnovel.gumroad.com/?section=_r7AKqNerJCkPD_OSiFDKQ%3D%3D" target="_blank" rel="noopener" class="btn btn-library">
+              VIEW ALL GUIDES &amp; NOVELS
+            </a>
+          </div>
+        </div>
+
+        <!-- Exact stopping point per instructions: SNEAK PEEK: The App AFTER THE BOOK -->
+        <div class="sneak-peek-divider">
+          <h2>SNEAK PEEK:<br />THE APP AFTER THE BOOK</h2>
+          <p style="max-width: 640px; margin: 0 auto 22px; font-size: 1.05rem; color: #f1eaff;">
+            Start your journey with our personality tests, personal &amp; preference inventory, couples matching, and relationship education tools.
+          </p>
+          <a href="https://theRaptors.netlify.app/personality" target="_blank" rel="noopener" class="btn btn-app">
+            START PERSONALITY TEST &amp; ENTER WEB APP
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
