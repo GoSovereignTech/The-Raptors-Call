@@ -41,6 +41,28 @@ footer{text-align:center;color:#cfe3ff;font-size:.95rem;margin-top:28px}
 <div class="sim">SIMULATION OF PROTOTYPE</div>
 </header>
 
+<section id="congo-video">
+<h2>THE FOREST WARNS THEM FIRST</h2>
+<p><strong>Prototype concept / diaspora-community simulation — web app and simulator live; hardware pilot in testing.</strong> Not a deployed system, and not a claim that armed groups are already being stopped.</p>
+<video autoplay muted loop controls playsinline preload="metadata" poster="group-demo-flyer-phone.png">
+  <source src="congo-women-empowered-web.mp4" type="video/mp4">
+  <track kind="captions" src="congo-captions.vtt" srclang="en" label="English" default>
+  Your browser does not support video. The simulation shows women checking a phone map together, sensor nodes relaying an approach without cell signal, elders seeing the dashboard, and the community moving to a safe place — no confrontation.
+</video>
+<p class="lead">Early warning and visibility without cell towers — prototype scenario for linked diaspora communities.</p>
+<p style="text-align:center"><strong>APP &rarr; SENSORS &rarr; DASHBOARD &rarr; TEAM &rarr; SAFETY</strong></p>
+<ul>
+<li><strong>APP:</strong> Women walking to water or the forest check the phone map together and share their last known position.</li>
+<li><strong>SENSORS:</strong> Ground relay nodes are designed to detect approach and relay without cell signal or towers. Concept graphic — prototype nodes in testing.</li>
+<li><strong>DASHBOARD:</strong> Elders and trusted team see the map, last known position, and approach direction.</li>
+<li><strong>TEAM:</strong> The community moves to a safe place, witnesses, and calls local authorities or emergency services. No confrontation.</li>
+</ul>
+<a class="btn demo" href="#demo-form">Book a 15-minute team demo<small>No obligation — leave your email below</small></a>
+<a class="btn ghost" href="https://theraptors.netlify.app">Open the free web app / simulator</a>
+<a class="btn ghost" href="#support">Sponsor the $300 component demo<small>$300 buys prototype components for a local/live demonstration — not a deployed forest system</small></a>
+<a class="btn ghost" href="https://sparklesnovel.gumroad.com">Download the guide</a>
+<p style="text-align:center">Watch again — did you spot the sensor node on the tree?</p>
+</section>
 <section id="demo-form">
 <h2>Book a 15-minute team demo — or join the local interest list</h2>
 <form id="interestForm" name="team-demo-interest" method="POST" data-netlify="true" netlify-honeypot="bot-field">
@@ -63,6 +85,7 @@ footer{text-align:center;color:#cfe3ff;font-size:.95rem;margin-top:28px}
 <p id="formNote" style="text-align:center;color:var(--cyan)"></p>
 </form>
 </section>
+
 <!-- Looping muted video, captions burned in. Keep this file beside group-demo-simulation-9x16.mp4 when pushing. -->
 <video autoplay muted loop playsinline preload="metadata" poster="group-demo-flyer-phone.png">
   <source src="group-demo-simulation-9x16.mp4" type="video/mp4">
@@ -71,18 +94,13 @@ footer{text-align:center;color:#cfe3ff;font-size:.95rem;margin-top:28px}
 
 <p class="lead">The Raptors Call links a woman to a trusted team that moves closer when risk rises.</p>
 
-<!-- Buttons: fund first, demo second, simulator third -->
-<a class="btn demo" href="https://cash.app/$StephenSutherland6">Fund the $300 live pilot — Cash App $StephenSutherland6<small>Be a founding supporter — any amount counts. You do not have to give the full $300. Report posted</small></a>
-<a class="btn primary" href="mailto:stephensutherlandmd@gmail.com?subject=15-min%20group%20demo%20request">Want a 15-min group demo? Leave email / call or text 240-424-0163<small>Church / sorority / campus safety / DV program</small></a>
-<a class="btn ghost" href="https://theraptors.netlify.app">Open free simulator<small>Web app live now — no install needed</small></a>
-<a class="btn ghost" href="https://sparklesnovel.gumroad.com">Buy the guide<small>Ebooks and loadouts on Gumroad</small></a>
 <a class="btn ghost" href="/protected-them.html">Read the 50 patterns — protected-them<small>Free</small></a>
 
 <section>
 <h2>Honest limits</h2>
 <p>Web app and simulator are live. Hardware pilot is being tested. Prototype nodes are <strong>designed to</strong> detect approach and relay without cell signal — a pilot measures actual detection and range in your terrain.</p>
 <p><strong>In immediate danger, call 911.</strong> This is not a guarantee. The team role is presence, witness, and calling 911 — no confrontation.</p>
-<p>No obligation beyond the 15-minute demonstration. A first demonstration uses about $300 in parts, which the group covers and keeps afterward.</p>
+<p>Prototype simulation. Web app/simulator live; hardware pilot being tested. Local emergency services and authorities first. Not a guarantee. No confrontation role. No obligation beyond the 15-minute demonstration. A first demonstration uses about $300 in parts, which the group covers and keeps afterward.</p>
 </section>
 
 <section>
@@ -95,6 +113,10 @@ footer{text-align:center;color:#cfe3ff;font-size:.95rem;margin-top:28px}
 </ul>
 </section>
 
+<section id="support">
+<h2>Optional support</h2>
+<p>Optional support: <a href="https://cash.app/$StephenSutherland6">Cash App $StephenSutherland6</a> — any amount counts toward the $300 component pilot. $300 buys prototype components for a local/live demonstration — not a deployed forest system.</p>
+</section>
 <footer>
 <p>Dr. Stephen Sutherland, Howard MD class of 2014, now in Baltimore.<br>
 The Raptors Call — lawful defensive early warning: detection, alert, escape, presence.</p>
@@ -102,7 +124,7 @@ The Raptors Call — lawful defensive early warning: detection, alert, escape, p
 </div>
 <script>
 (function(){
-  var src=new URLSearchParams(location.search).get('src')||'';
+  var q=new URLSearchParams(location.search);var src=q.get('src')||'';var church=q.get('church')||'';if(church){src=src+(src?'|':'')+'church='+church;var sc=document.querySelector('select[name=scenario]');if(sc)sc.value='africa';}
   if(src){document.getElementById('srcField').value=src;try{sessionStorage.setItem('raptors_src',src);}catch(e){}}
   var mode='demo';
   document.querySelectorAll('#interestForm button[data-mode]').forEach(function(b){b.addEventListener('click',function(){mode=b.dataset.mode;});});
