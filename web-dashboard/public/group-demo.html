@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Raptors Call — Book a 15-Minute Team Demo</title>
+<meta name="description" content="The Raptors Call links a woman to a trusted team that moves closer when risk rises. Free web app and simulator live; hardware pilot being tested.">
+<style>
+:root{--navy:#081428;--navy2:#0d203c;--gold:#ffc940;--cyan:#5ae6ff;--green:#50ffaa;--cream:#fff8e1;--orange:#ff8c28}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--navy);color:#fff;line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:20px 18px 56px}
+header{text-align:center;padding:14px 0 6px}
+h1{color:var(--gold);letter-spacing:.06em;margin:.2em 0;font-size:clamp(1.7rem,6vw,2.6rem)}
+.crumbs{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:12px 0}
+.crumbs span{border:2px solid var(--gold);border-radius:999px;padding:5px 14px;font-weight:700;color:var(--cyan);background:var(--navy2);font-size:.9rem}
+.crumbs span:last-child{color:var(--green)}
+.crumbs b{color:var(--gold);align-self:center}
+.sim{display:inline-block;background:var(--orange);color:var(--navy);font-weight:800;border-radius:999px;padding:4px 16px;margin:8px 0}
+video{width:100%;max-height:78vh;border:3px solid var(--gold);border-radius:16px;background:#000}
+.lead{font-size:1.25rem;text-align:center;color:var(--cream);margin:20px 6px}
+.btn{display:block;text-align:center;text-decoration:none;font-weight:800;font-size:1.12rem;border-radius:14px;padding:16px 18px;margin:12px 0;border:2px solid var(--gold)}
+.btn.primary{background:var(--gold);color:var(--navy)}
+.btn.demo{background:var(--green);color:var(--navy);border-color:var(--green)}
+.btn.ghost{background:var(--navy2);color:#fff}
+.btn small{display:block;font-weight:600;font-size:.92rem;opacity:.85}
+section{background:var(--navy2);border:1px solid #2a4a7a;border-radius:16px;padding:18px 20px;margin:22px 0}
+h2{color:var(--gold);margin-top:0}
+a{color:var(--cyan)}
+form label{display:block;font-weight:700;margin:12px 0 4px;color:var(--cream)}
+form input,form select{width:100%;padding:13px;border-radius:10px;border:2px solid #2a4a7a;background:#fff;color:#081428;font-size:1rem}
+form button{width:100%;cursor:pointer}
+footer{text-align:center;color:#cfe3ff;font-size:.95rem;margin-top:28px}
+#src{color:var(--cyan);font-weight:700}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>THE RAPTORS CALL</h1>
+<div class="crumbs"><span>APP</span><b>&gt;</b><span>SENSORS</span><b>&gt;</b><span>DASHBOARD</span><b>&gt;</b><span>TEAM</span><b>&gt;</b><span>SAFETY</span></div>
+<div class="sim">SIMULATION OF PROTOTYPE</div>
+</header>
+
+<section id="demo-form">
+<h2>Book a 15-minute team demo — or join the local interest list</h2>
+<form id="interestForm" name="team-demo-interest" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+<input type="hidden" name="form-name" value="team-demo-interest">
+<p style="display:none"><label>Leave this empty <input name="bot-field"></label></p>
+<input type="hidden" name="src" id="srcField" value="">
+<label>Name <input name="name" autocomplete="name"></label>
+<label>Email (required) <input name="email" type="email" required autocomplete="email"></label>
+<label>Group / church <input name="group"></label>
+<label>City / Country <input name="city"></label>
+<label>Role <input name="role"></label>
+<label>Phone (optional) <input name="phone" type="tel" autocomplete="tel"></label>
+<label>I want
+<select name="want"><option value="demo">15-minute demo</option><option value="updates">Updates</option><option value="support">Support / fund</option></select></label>
+<label>Scenario that fits
+<select name="scenario"><option value="campus">Campus</option><option value="family">Family / voice clone</option><option value="community">Community</option><option value="africa">Africa / diaspora church</option></select></label>
+<button class="btn demo" type="submit" data-mode="demo">Request 15-min demo</button>
+<button class="btn ghost" type="submit" data-mode="updates">Just send me updates</button>
+<p style="text-align:center">Call or text <a href="tel:+12404240163">240-424-0163</a>. No obligation.</p>
+<p id="formNote" style="text-align:center;color:var(--cyan)"></p>
+</form>
+</section>
+<!-- Looping muted video, captions burned in. Keep this file beside group-demo-simulation-9x16.mp4 when pushing. -->
+<video autoplay muted loop playsinline preload="metadata" poster="group-demo-flyer-phone.png">
+  <source src="group-demo-simulation-9x16.mp4" type="video/mp4">
+  Your browser does not support video. The simulation shows: one button press, sensors relay without cell signal, the team sees the dashboard map, neighbors move closer and witness, and no attack happens — that is the goal.
+</video>
+
+<p class="lead">The Raptors Call links a woman to a trusted team that moves closer when risk rises.</p>
+
+<!-- Buttons: fund first, demo second, simulator third -->
+<a class="btn demo" href="https://cash.app/$StephenSutherland6">Fund the $300 live pilot — Cash App $StephenSutherland6<small>Be a founding supporter — any amount counts. You do not have to give the full $300. Report posted</small></a>
+<a class="btn primary" href="mailto:stephensutherlandmd@gmail.com?subject=15-min%20group%20demo%20request">Want a 15-min group demo? Leave email / call or text 240-424-0163<small>Church / sorority / campus safety / DV program</small></a>
+<a class="btn ghost" href="https://theraptors.netlify.app">Open free simulator<small>Web app live now — no install needed</small></a>
+<a class="btn ghost" href="https://sparklesnovel.gumroad.com">Buy the guide<small>Ebooks and loadouts on Gumroad</small></a>
+<a class="btn ghost" href="/protected-them.html">Read the 50 patterns — protected-them<small>Free</small></a>
+
+<section>
+<h2>Honest limits</h2>
+<p>Web app and simulator are live. Hardware pilot is being tested. Prototype nodes are <strong>designed to</strong> detect approach and relay without cell signal — a pilot measures actual detection and range in your terrain.</p>
+<p><strong>In immediate danger, call 911.</strong> This is not a guarantee. The team role is presence, witness, and calling 911 — no confrontation.</p>
+<p>No obligation beyond the 15-minute demonstration. A first demonstration uses about $300 in parts, which the group covers and keeps afterward.</p>
+</section>
+
+<section>
+<h2>Report: what came in</h2>
+<p>Receipts, component photos, and the demo date will be posted here as sponsorship arrives, so every contributor can see the finish line being crossed.</p>
+<ul>
+<li>Received so far: <em>to be posted</em></li>
+<li>Components purchased: <em>photos to be posted</em></li>
+<li>Live demo date: <em>to be announced</em></li>
+</ul>
+</section>
+
+<footer>
+<p>Dr. Stephen Sutherland, Howard MD class of 2014, now in Baltimore.<br>
+The Raptors Call — lawful defensive early warning: detection, alert, escape, presence.</p>
+</footer>
+</div>
+<script>
+(function(){
+  var src=new URLSearchParams(location.search).get('src')||'';
+  if(src){document.getElementById('srcField').value=src;try{sessionStorage.setItem('raptors_src',src);}catch(e){}}
+  var mode='demo';
+  document.querySelectorAll('#interestForm button[data-mode]').forEach(function(b){b.addEventListener('click',function(){mode=b.dataset.mode;});});
+  document.getElementById('interestForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var form=e.target;
+    var f=new FormData(form);
+    if(mode==='updates') f.set('want','updates');
+    var note=document.getElementById('formNote');
+    note.textContent='Sending\u2026';
+    fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(f).toString()})
+    .then(function(r){
+      if(!r.ok) throw new Error('submit failed');
+      note.textContent='Received \u2014 thank you. We will call/text to schedule. No obligation.';
+      form.reset();
+    })
+    .catch(function(){
+      var lines=[]; f.forEach(function(v,k){if(v&&k!=='form-name'&&k!=='bot-field')lines.push(k+': '+v);});
+      var subject=encodeURIComponent(mode==='updates'?'Raptors Call updates signup':'15-min team demo request');
+      var mail='mailto:stephensutherlandmd@gmail.com?subject='+subject+'&body='+encodeURIComponent(lines.join('\n'));
+      note.innerHTML='That did not go through. <a href="'+mail+'">Tap here to send by email instead</a> \u2014 or call/text 240-424-0163.';
+    });
+  });
+})();
+</script>
+</body>
+</html>
